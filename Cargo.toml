@@ -1,0 +1,26 @@
+[package]
+name = "egui_wgpu_win32"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+windows = { version = "0.61.3", features = [
+    "Win32_UI_WindowsAndMessaging", 
+    "Win32_System_LibraryLoader", 
+    "Win32_UI_Input_KeyboardAndMouse", 
+    "Win32_Graphics_Gdi",
+    "Win32_Graphics_Dwm",
+    "Win32_System_Ole",
+    "Win32_System_Memory",
+    "Win32_System_DataExchange",
+] }
+tracing = "0.1"
+anyhow = "1.0.98"
+egui = "0.32"
+egui-wgpu = "0.32"
+wgpu = "25"
+pollster = "0.4"
+raw-window-handle = "0.6"
+
+[dev-dependencies]
+tracing-subscriber = "0.3.19"
